@@ -3,36 +3,6 @@
     {
       "key": "ETH:below",
       "asset": "ETH",
-      "message": "🔻 ETH cayó bajo 1,800 → $1,717.43",
-      "at": "2026-11-23T12:21:04Z"
-    },
-    {
-      "key": "ETH:below",
-      "asset": "ETH",
-      "message": "🔻 ETH cayó bajo 1,800 → $1,710.45",
-      "at": "2026-11-24T00:47:15Z"
-    },
-    {
-      "key": "BTC:below",
-      "asset": "BTC",
-      "message": "🔻 BTC cayó bajo 60,000 → $59,474.00",
-      "at": "2026-11-24T10:51:54Z"
-    },
-    {
-      "key": "ETH:below",
-      "asset": "ETH",
-      "message": "🔻 ETH cayó bajo 1,800 → $1,676.31",
-      "at": "2026-11-24T10:51:54Z"
-    },
-    {
-      "key": "BTC:below",
-      "asset": "BTC",
-      "message": "🔻 BTC cayó bajo 60,000 → $59,685.00",
-      "at": "2026-11-24T21:07:55Z"
-    },
-    {
-      "key": "ETH:below",
-      "asset": "ETH",
       "message": "🔻 ETH cayó bajo 1,800 → $1,672.51",
       "at": "2026-11-24T21:07:55Z"
     },
@@ -299,13 +269,43 @@
       "asset": "SOL",
       "message": "⚡ SOL -18.39% en 24h → $55.25",
       "at": "2026-12-05T01:45:41Z"
+    },
+    {
+      "key": "BTC:below",
+      "asset": "BTC",
+      "message": "🔻 BTC cayó bajo 60,000 → $42,653.00",
+      "at": "2026-12-05T10:36:34Z"
+    },
+    {
+      "key": "BTC:move24h",
+      "asset": "BTC",
+      "message": "⚡ BTC -15.80% en 24h → $42,653.00",
+      "at": "2026-12-05T10:36:34Z"
+    },
+    {
+      "key": "ETH:below",
+      "asset": "ETH",
+      "message": "🔻 ETH cayó bajo 1,800 → $1,375.65",
+      "at": "2026-12-05T10:36:34Z"
+    },
+    {
+      "key": "ETH:move24h",
+      "asset": "ETH",
+      "message": "⚡ ETH -11.12% en 24h → $1,375.65",
+      "at": "2026-12-05T10:36:34Z"
+    },
+    {
+      "key": "SOL:move24h",
+      "asset": "SOL",
+      "message": "⚡ SOL -16.32% en 24h → $55.75",
+      "at": "2026-12-05T10:36:34Z"
     }
   ],
   "last_sent": {
-    "BTC:move24h": "2026-12-05T01:45:41Z",
-    "SOL:move24h": "2026-12-05T01:45:41Z",
-    "ETH:below": "2026-12-05T01:45:41Z",
-    "ETH:move24h": "2026-12-05T01:45:41Z",
-    "BTC:below": "2026-12-05T01:45:41Z"
+    "BTC:move24h": "2026-12-05T10:36:34Z",
+    "SOL:move24h": "2026-12-05T10:36:34Z",
+    "ETH:below": "2026-12-05T10:36:34Z",
+    "ETH:move24h": "2026-12-05T10:36:34Z",
+    "BTC:below": "2026-12-05T10:36:34Z"
   }
 }
