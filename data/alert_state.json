@@ -1,18 +1,6 @@
 {
   "history": [
     {
-      "key": "BTC:move24h",
-      "asset": "BTC",
-      "message": "⚡ BTC -17.22% en 24h → $43,525.00",
-      "at": "2026-12-05T01:45:41Z"
-    },
-    {
-      "key": "ETH:below",
-      "asset": "ETH",
-      "message": "🔻 ETH cayó bajo 1,800 → $1,368.82",
-      "at": "2026-12-05T01:45:41Z"
-    },
-    {
       "key": "ETH:move24h",
       "asset": "ETH",
       "message": "⚡ ETH -14.18% en 24h → $1,368.82",
@@ -299,13 +287,25 @@
       "asset": "ETH",
       "message": "🔻 ETH cayó bajo 1,800 → $1,483.58",
       "at": "2026-12-13T09:04:38Z"
+    },
+    {
+      "key": "BTC:below",
+      "asset": "BTC",
+      "message": "🔻 BTC cayó bajo 60,000 → $47,724.00",
+      "at": "2026-12-14T00:49:20Z"
+    },
+    {
+      "key": "ETH:below",
+      "asset": "ETH",
+      "message": "🔻 ETH cayó bajo 1,800 → $1,476.17",
+      "at": "2026-12-14T00:49:20Z"
     }
   ],
   "last_sent": {
     "BTC:move24h": "2026-12-09T12:40:39Z",
     "SOL:move24h": "2026-12-06T19:14:54Z",
-    "ETH:below": "2026-12-13T09:04:38Z",
+    "ETH:below": "2026-12-14T00:49:20Z",
     "ETH:move24h": "2026-12-06T19:14:54Z",
-    "BTC:below": "2026-12-13T09:04:38Z"
+    "BTC:below": "2026-12-14T00:49:20Z"
   }
 }
