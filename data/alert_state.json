@@ -3,18 +3,6 @@
     {
       "key": "BTC:below",
       "asset": "BTC",
-      "message": "🔻 BTC cayó bajo 60,000 → $45,188.00",
-      "at": "2026-12-18T16:12:23Z"
-    },
-    {
-      "key": "ETH:below",
-      "asset": "ETH",
-      "message": "🔻 ETH cayó bajo 1,800 → $1,488.35",
-      "at": "2026-12-18T16:12:23Z"
-    },
-    {
-      "key": "BTC:below",
-      "asset": "BTC",
       "message": "🔻 BTC cayó bajo 60,000 → $45,697.00",
       "at": "2026-12-19T00:28:09Z"
     },
@@ -299,13 +287,25 @@
       "asset": "ETH",
       "message": "🔻 ETH cayó bajo 1,800 → $1,558.79",
       "at": "2026-12-26T05:42:58Z"
+    },
+    {
+      "key": "BTC:below",
+      "asset": "BTC",
+      "message": "🔻 BTC cayó bajo 60,000 → $49,213.00",
+      "at": "2026-12-26T12:52:50Z"
+    },
+    {
+      "key": "ETH:below",
+      "asset": "ETH",
+      "message": "🔻 ETH cayó bajo 1,800 → $1,571.65",
+      "at": "2026-12-26T12:52:50Z"
     }
   ],
   "last_sent": {
     "BTC:move24h": "2026-12-25T05:50:20Z",
     "SOL:move24h": "2026-12-19T13:09:36Z",
-    "ETH:below": "2026-12-26T05:42:58Z",
+    "ETH:below": "2026-12-26T12:52:50Z",
     "ETH:move24h": "2026-12-19T13:09:36Z",
-    "BTC:below": "2026-12-26T05:42:58Z"
+    "BTC:below": "2026-12-26T12:52:50Z"
   }
 }
